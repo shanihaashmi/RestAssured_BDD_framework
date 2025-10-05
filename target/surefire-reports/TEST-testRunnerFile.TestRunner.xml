@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="testRunnerFile.TestRunner" time="11.362" tests="3" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="17"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="C:\Users\Ashmi\eclipse-workspace\RestAssured_BDD_Framework\target\test-classes;C:\Users\Ashmi\eclipse-workspace\RestAssured_BDD_Framework\target\classes;C:\Users\Ashmi\.m2\repository\io\rest-assured\rest-assured\5.5.6\rest-assured-5.5.6.jar;C:\Users\Ashmi\.m2\repository\org\apache\groovy\groovy\4.0.22\groovy-4.0.22.jar;C:\Users\Ashmi\.m2\repository\org\apache\groovy\groovy-xml\4.0.22\groovy-xml-4.0.22.jar;C:\Users\Ashmi\.m2\repository\org\apache\httpcomponents\httpclient\4.5.13\httpclient-4.5.13.jar;C:\Users\Ashmi\.m2\repository\org\apache\httpcomponents\httpcore\4.4.13\httpcore-4.4.13.jar;C:\Users\Ashmi\.m2\repository\commons-logging\commons-logging\1.2\commons-logging-1.2.jar;C:\Users\Ashmi\.m2\repository\commons-codec\commons-codec\1.11\commons-codec-1.11.jar;C:\Users\Ashmi\.m2\repository\org\apache\httpcomponents\httpmime\4.5.13\httpmime-4.5.13.jar;C:\Users\Ashmi\.m2\repository\org\hamcrest\hamcrest\2.2\hamcrest-2.2.jar;C:\Users\Ashmi\.m2\repository\org\ccil\cowan\tagsoup\tagsoup\1.2.1\tagsoup-1.2.1.jar;C:\Users\Ashmi\.m2\repository\io\rest-assured\json-path\5.5.6\json-path-5.5.6.jar;C:\Users\Ashmi\.m2\repository\org\apache\groovy\groovy-json\4.0.22\groovy-json-4.0.22.jar;C:\Users\Ashmi\.m2\repository\io\rest-assured\rest-assured-common\5.5.6\rest-assured-common-5.5.6.jar;C:\Users\Ashmi\.m2\repository\io\rest-assured\xml-path\5.5.6\xml-path-5.5.6.jar;C:\Users\Ashmi\.m2\repository\org\apache\commons\commons-lang3\3.18.0\commons-lang3-3.18.0.jar;C:\Users\Ashmi\.m2\repository\io\cucumber\cucumber-java\7.29.0\cucumber-java-7.29.0.jar;C:\Users\Ashmi\.m2\repository\io\cucumber\cucumber-core\7.29.0\cucumber-core-7.29.0.jar;C:\Users\Ashmi\.m2\repository\io\cucumber\cucumber-gherkin\7.29.0\cucumber-gherkin-7.29.0.jar;C:\Users\Ashmi\.m2\repository\io\cucumber\cucumber-gherkin-messages\7.29.0\cucumber-gherkin-messages-7.29.0.jar;C:\Users\Ashmi\.m2\repository\io\cucumber\gherkin\35.1.0\gherkin-35.1.0.jar;C:\Users\Ashmi\.m2\repository\org\assertj\assertj-core\3.27.5\assertj-core-3.27.5.jar;C:\Users\Ashmi\.m2\repository\net\bytebuddy\byte-buddy\1.17.7\byte-buddy-1.17.7.jar;C:\Users\Ashmi\.m2\repository\io\cucumber\messages\29.0.1\messages-29.0.1.jar;C:\Users\Ashmi\.m2\repository\io\cucumber\pretty-formatter\2.3.0\pretty-formatter-2.3.0.jar;C:\Users\Ashmi\.m2\repository\io\cucumber\query\14.3.0\query-14.3.0.jar;C:\Users\Ashmi\.m2\repository\io\cucumber\teamcity-formatter\0.1.1\teamcity-formatter-0.1.1.jar;C:\Users\Ashmi\.m2\repository\io\cucumber\testng-xml-formatter\0.6.0\testng-xml-formatter-0.6.0.jar;C:\Users\Ashmi\.m2\repository\io\cucumber\tag-expressions\6.1.2\tag-expressions-6.1.2.jar;C:\Users\Ashmi\.m2\repository\io\cucumber\cucumber-expressions\18.0.1\cucumber-expressions-18.0.1.jar;C:\Users\Ashmi\.m2\repository\io\cucumber\cucumber-json-formatter\0.2.1\cucumber-json-formatter-0.2.1.jar;C:\Users\Ashmi\.m2\repository\io\cucumber\datatable\7.29.0\datatable-7.29.0.jar;C:\Users\Ashmi\.m2\repository\io\cucumber\cucumber-plugin\7.29.0\cucumber-plugin-7.29.0.jar;C:\Users\Ashmi\.m2\repository\io\cucumber\docstring\7.29.0\docstring-7.29.0.jar;C:\Users\Ashmi\.m2\repository\io\cucumber\html-formatter\21.15.1\html-formatter-21.15.1.jar;C:\Users\Ashmi\.m2\repository\io\cucumber\junit-xml-formatter\0.9.0\junit-xml-formatter-0.9.0.jar;C:\Users\Ashmi\.m2\repository\io\cucumber\ci-environment\10.0.1\ci-environment-10.0.1.jar;C:\Users\Ashmi\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\Ashmi\.m2\repository\io\cucumber\cucumber-junit\7.29.0\cucumber-junit-7.29.0.jar;C:\Users\Ashmi\.m2\repository\junit\junit\4.13.2\junit-4.13.2.jar;C:\Users\Ashmi\.m2\repository\org\hamcrest\hamcrest-core\1.3\hamcrest-core-1.3.jar;C:\Users\Ashmi\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.20.0\jackson-databind-2.20.0.jar;C:\Users\Ashmi\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.20\jackson-annotations-2.20.jar;C:\Users\Ashmi\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.20.0\jackson-core-2.20.0.jar;C:\Users\Ashmi\.m2\repository\org\codehaus\groovy\groovy\3.0.25\groovy-3.0.25.jar;"/>
+    <property name="java.vm.vendor" value="Oracle Corporation"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://java.oracle.com/"/>
+    <property name="user.timezone" value="Asia/Calcutta"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="java.vm.specification.version" value="17"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="IN"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Java\jdk-17\bin"/>
+    <property name="sun.java.command" value="C:\Users\Ashmi\AppData\Local\Temp\surefire6707807275891307112\surefirebooter-20250927042124880_3.jar C:\Users\Ashmi\AppData\Local\Temp\surefire6707807275891307112 2025-09-27T04-21-24_543-jvmRun1 surefire-20250927042124880_1tmp surefire_0-20250927042124880_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="C:\Users\Ashmi\eclipse-workspace\RestAssured_BDD_Framework\target\test-classes;C:\Users\Ashmi\eclipse-workspace\RestAssured_BDD_Framework\target\classes;C:\Users\Ashmi\.m2\repository\io\rest-assured\rest-assured\5.5.6\rest-assured-5.5.6.jar;C:\Users\Ashmi\.m2\repository\org\apache\groovy\groovy\4.0.22\groovy-4.0.22.jar;C:\Users\Ashmi\.m2\repository\org\apache\groovy\groovy-xml\4.0.22\groovy-xml-4.0.22.jar;C:\Users\Ashmi\.m2\repository\org\apache\httpcomponents\httpclient\4.5.13\httpclient-4.5.13.jar;C:\Users\Ashmi\.m2\repository\org\apache\httpcomponents\httpcore\4.4.13\httpcore-4.4.13.jar;C:\Users\Ashmi\.m2\repository\commons-logging\commons-logging\1.2\commons-logging-1.2.jar;C:\Users\Ashmi\.m2\repository\commons-codec\commons-codec\1.11\commons-codec-1.11.jar;C:\Users\Ashmi\.m2\repository\org\apache\httpcomponents\httpmime\4.5.13\httpmime-4.5.13.jar;C:\Users\Ashmi\.m2\repository\org\hamcrest\hamcrest\2.2\hamcrest-2.2.jar;C:\Users\Ashmi\.m2\repository\org\ccil\cowan\tagsoup\tagsoup\1.2.1\tagsoup-1.2.1.jar;C:\Users\Ashmi\.m2\repository\io\rest-assured\json-path\5.5.6\json-path-5.5.6.jar;C:\Users\Ashmi\.m2\repository\org\apache\groovy\groovy-json\4.0.22\groovy-json-4.0.22.jar;C:\Users\Ashmi\.m2\repository\io\rest-assured\rest-assured-common\5.5.6\rest-assured-common-5.5.6.jar;C:\Users\Ashmi\.m2\repository\io\rest-assured\xml-path\5.5.6\xml-path-5.5.6.jar;C:\Users\Ashmi\.m2\repository\org\apache\commons\commons-lang3\3.18.0\commons-lang3-3.18.0.jar;C:\Users\Ashmi\.m2\repository\io\cucumber\cucumber-java\7.29.0\cucumber-java-7.29.0.jar;C:\Users\Ashmi\.m2\repository\io\cucumber\cucumber-core\7.29.0\cucumber-core-7.29.0.jar;C:\Users\Ashmi\.m2\repository\io\cucumber\cucumber-gherkin\7.29.0\cucumber-gherkin-7.29.0.jar;C:\Users\Ashmi\.m2\repository\io\cucumber\cucumber-gherkin-messages\7.29.0\cucumber-gherkin-messages-7.29.0.jar;C:\Users\Ashmi\.m2\repository\io\cucumber\gherkin\35.1.0\gherkin-35.1.0.jar;C:\Users\Ashmi\.m2\repository\org\assertj\assertj-core\3.27.5\assertj-core-3.27.5.jar;C:\Users\Ashmi\.m2\repository\net\bytebuddy\byte-buddy\1.17.7\byte-buddy-1.17.7.jar;C:\Users\Ashmi\.m2\repository\io\cucumber\messages\29.0.1\messages-29.0.1.jar;C:\Users\Ashmi\.m2\repository\io\cucumber\pretty-formatter\2.3.0\pretty-formatter-2.3.0.jar;C:\Users\Ashmi\.m2\repository\io\cucumber\query\14.3.0\query-14.3.0.jar;C:\Users\Ashmi\.m2\repository\io\cucumber\teamcity-formatter\0.1.1\teamcity-formatter-0.1.1.jar;C:\Users\Ashmi\.m2\repository\io\cucumber\testng-xml-formatter\0.6.0\testng-xml-formatter-0.6.0.jar;C:\Users\Ashmi\.m2\repository\io\cucumber\tag-expressions\6.1.2\tag-expressions-6.1.2.jar;C:\Users\Ashmi\.m2\repository\io\cucumber\cucumber-expressions\18.0.1\cucumber-expressions-18.0.1.jar;C:\Users\Ashmi\.m2\repository\io\cucumber\cucumber-json-formatter\0.2.1\cucumber-json-formatter-0.2.1.jar;C:\Users\Ashmi\.m2\repository\io\cucumber\datatable\7.29.0\datatable-7.29.0.jar;C:\Users\Ashmi\.m2\repository\io\cucumber\cucumber-plugin\7.29.0\cucumber-plugin-7.29.0.jar;C:\Users\Ashmi\.m2\repository\io\cucumber\docstring\7.29.0\docstring-7.29.0.jar;C:\Users\Ashmi\.m2\repository\io\cucumber\html-formatter\21.15.1\html-formatter-21.15.1.jar;C:\Users\Ashmi\.m2\repository\io\cucumber\junit-xml-formatter\0.9.0\junit-xml-formatter-0.9.0.jar;C:\Users\Ashmi\.m2\repository\io\cucumber\ci-environment\10.0.1\ci-environment-10.0.1.jar;C:\Users\Ashmi\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\Ashmi\.m2\repository\io\cucumber\cucumber-junit\7.29.0\cucumber-junit-7.29.0.jar;C:\Users\Ashmi\.m2\repository\junit\junit\4.13.2\junit-4.13.2.jar;C:\Users\Ashmi\.m2\repository\org\hamcrest\hamcrest-core\1.3\hamcrest-core-1.3.jar;C:\Users\Ashmi\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.20.0\jackson-databind-2.20.0.jar;C:\Users\Ashmi\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.20\jackson-annotations-2.20.jar;C:\Users\Ashmi\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.20.0\jackson-core-2.20.0.jar;C:\Users\Ashmi\.m2\repository\org\codehaus\groovy\groovy\3.0.25\groovy-3.0.25.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\Ashmi"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2024-07-16"/>
+    <property name="java.home" value="C:\Program Files\Java\jdk-17"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="C:\Users\Ashmi\eclipse-workspace\RestAssured_BDD_Framework"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="C:\Users\Ashmi\AppData\Local\Temp\surefire6707807275891307112\surefirebooter-20250927042124880_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="17.0.12+8-LTS-286"/>
+    <property name="user.name" value="Ashmi"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="Java(TM) SE Runtime Environment"/>
+    <property name="file.encoding" value="Cp1252"/>
+    <property name="java.vm.name" value="Java HotSpot(TM) 64-Bit Server VM"/>
+    <property name="localRepository" value="C:\Users\Ashmi\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://bugreport.java.com/bugreport/"/>
+    <property name="java.io.tmpdir" value="C:\Users\Ashmi\AppData\Local\Temp\"/>
+    <property name="java.version" value="17.0.12"/>
+    <property name="user.dir" value="C:\Users\Ashmi\eclipse-workspace\RestAssured_BDD_Framework"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="C:\Program Files\Java\jdk-17\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files\Common Files\Oracle\Java\javapath;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\nodejs\;C:\Program Files\Java\jdk-17\bin;C:\Program Files\apache-maven-3.9.9\bin;C:\Program Files\Git\cmd;C:\Users\Ashmi\AppData\Local\Microsoft\WindowsApps;C:\Users\Ashmi\AppData\Roaming\npm;C:\Program Files\Java\jdk-17\bin;C:\Program Files\apache-maven-3.9.11\bin;;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="java.vendor" value="Oracle Corporation"/>
+    <property name="java.vm.version" value="17.0.12+8-LTS-286"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="61.0"/>
+  </properties>
+  <testcase name="Verify If place is being successfully added using AddPlaceAPI #1" classname="Validating Add Place Api" time="6.278">
+    <system-out><![CDATA[
+@AddPlace
+Scenario: Verify If place is being successfully added using AddPlaceAPI   # file:///C:/Users/Ashmi/eclipse-workspace/RestAssured_BDD_Framework/src/test/java/FeatureFiles/AddPlaceApiValidations.feature:14
+  âœ” Given Add Place payload "First House" "Chennai" "English"             # stepDefinitions.StepDefinitionsImplementation.add_place_payload(java.lang.String,java.lang.String,java.lang.String)
+  âœ” When User calls "addPlaceAPI" with "Post" http request                # stepDefinitions.StepDefinitionsImplementation.user_calls_with_post_http_request(java.lang.String,java.lang.String)
+  âœ” Then Api call got success with status code 200                        # stepDefinitions.StepDefinitionsImplementation.api_call_got_success_with_status_code(java.lang.Integer)
+  âœ” And "status" in response body is "OK"                                 # stepDefinitions.StepDefinitionsImplementation.in_response_body_is(java.lang.String,java.lang.String)
+  âœ” And "scope" in response body is "APP"                                 # stepDefinitions.StepDefinitionsImplementation.in_response_body_is(java.lang.String,java.lang.String)
+  âœ” And verify place_id created maps to "First House" using "getPlaceAPI" # stepDefinitions.StepDefinitionsImplementation.verify_place_id_craeted_maps_to_using(java.lang.String,java.lang.String)
+]]></system-out>
+  </testcase>
+  <testcase name="Verify If place is being successfully added using AddPlaceAPI #2" classname="Validating Add Place Api" time="1.835">
+    <system-out><![CDATA[
+@AddPlace
+Scenario: Verify If place is being successfully added using AddPlaceAPI    # file:///C:/Users/Ashmi/eclipse-workspace/RestAssured_BDD_Framework/src/test/java/FeatureFiles/AddPlaceApiValidations.feature:15
+  âœ” Given Add Place payload "Second House" "Coimbatore" "Tamil"            # stepDefinitions.StepDefinitionsImplementation.add_place_payload(java.lang.String,java.lang.String,java.lang.String)
+  âœ” When User calls "addPlaceAPI" with "Post" http request                 # stepDefinitions.StepDefinitionsImplementation.user_calls_with_post_http_request(java.lang.String,java.lang.String)
+  âœ” Then Api call got success with status code 200                         # stepDefinitions.StepDefinitionsImplementation.api_call_got_success_with_status_code(java.lang.Integer)
+  âœ” And "status" in response body is "OK"                                  # stepDefinitions.StepDefinitionsImplementation.in_response_body_is(java.lang.String,java.lang.String)
+  âœ” And "scope" in response body is "APP"                                  # stepDefinitions.StepDefinitionsImplementation.in_response_body_is(java.lang.String,java.lang.String)
+  âœ” And verify place_id created maps to "Second House" using "getPlaceAPI" # stepDefinitions.StepDefinitionsImplementation.verify_place_id_craeted_maps_to_using(java.lang.String,java.lang.String)
+]]></system-out>
+  </testcase>
+  <testcase name="verify if delete Place functionality is working as expected" classname="Validating Add Place Api" time="2.264">
+    <system-out><![CDATA[
+@DeletePlace
+Scenario: verify if delete Place functionality is working as expected # file:///C:/Users/Ashmi/eclipse-workspace/RestAssured_BDD_Framework/src/test/java/FeatureFiles/AddPlaceApiValidations.feature:19
+  âœ” Given Add Delete Payload                                          # stepDefinitions.StepDefinitionsImplementation.add_delete_payload()
+  âœ” When User calls "deletePlaceAPI" with "Post" http request         # stepDefinitions.StepDefinitionsImplementation.user_calls_with_post_http_request(java.lang.String,java.lang.String)
+  âœ” Then Api call got success with status code 200                    # stepDefinitions.StepDefinitionsImplementation.api_call_got_success_with_status_code(java.lang.Integer)
+  âœ” And "status" in response body is "OK"                             # stepDefinitions.StepDefinitionsImplementation.in_response_body_is(java.lang.String,java.lang.String)
+]]></system-out>
+  </testcase>
+</testsuite>
